@@ -1,0 +1,50 @@
+[Welcome to the eopIoratoria wiki!](https://github.com/barionleg/eopIoratoria/wiki/Home)
+
+barionleg-eopIoratoria
+
+[Lyons_Elem-intro-Hopf-fibration.pdf on dBÅRdginal pages footer](https://github.com/barionleg/eopIoratoria/wiki)
+
+
+barionleg.github.io/eopioratoria/ in phormat barionleg.github.io/eopIoratoria/ within exploratoria based on (skål) sadgegrdzelo სადღეგრძელო მაი$პიჼძელი (HögbÆRgs hagel Winstitutet setkva/sitkva vid zukunfts barionlegitimation at s.c. STARGATES) princips! An online hommage to the Exploratorium
+
+# 2 different Pi's  compartion on Quantic Stages gives huge differences
+
+
+https://barionleg.github.io/eopIoratoria/hopf-fibration_qPi_3.142857142857143.html 
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ccfbd699-ec9a-42a2-a041-51bda3d4d3b1" /> 
+
+https://barionleg.github.io/eopIoratoria/hopf-fibration.html 
+
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f8b9e250-3ba1-4d63-adb9-83064911bf7d" />
+
+
+
+https://barionleg.github.io/eopIoratoria/
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/80ceb28f-0c86-4b1f-b4af-ac24138368ad" />
+
+
+https://barionleg.github.io/eopIoratoria/exhibits/mathematics/hopf-fibration/
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/eb4763fa-45df-4c65-8f31-a38eb34e453d" />
+
+https://exploratoria.github.io/exhibits/chemistry/buckyball/index.html
+
+<img width="1826" height="832" alt="image" src="https://github.com/user-attachments/assets/158ec094-fb35-403f-a9b9-d9d76b8005a3" />
+
+
+https://barionleg.github.io/eopIoratoria/exhibits/
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1b44d177-6fb9-41c5-8f6e-e772ecdf3668" />
+
+https://barionleg.github.io/eopIoratoria/exhibits/mathematics/
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/efbe1498-e9c7-4edd-bd1e-fe1e4aef66ed" />
+
+
+
+https://nilesjohnson.net/hopf-production.html
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/de46b398-a000-4973-a5f1-469653aad316" />
