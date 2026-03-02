@@ -2,6 +2,8 @@
 
 medici lamin ckი  меДси Латин ский 
 
+Roman_numerals_Conventer
+
 barionleg.aromanw_IO mgvimeli νακäl. 
 ჼA℞IØჼλeg.aromånш_IO µeyВмшmgvimelი νåκäl: Давайте стремиться к гармонии и будем жить в согласии.
 πιολἉρμονίαβηηωμε μεγβημελη νακαι. 
