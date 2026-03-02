@@ -1,6 +1,6 @@
 [Welcome to the ORCA wiki!](https://github.com/uoxyc/ORCA/wiki/Home/)
 
-
+სავარაუდო დელის wiev
 
 https://uoxyc.github.io/ORCA/top-contributor-network/
 
